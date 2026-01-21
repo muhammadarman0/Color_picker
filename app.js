@@ -9,6 +9,6 @@ function colorGen() {
     let blue = Math.floor(Math.random() * 256)
 
     let color = document.body.style.backgroundColor = "rgba(" + red + "," + green + "," + blue + ")";
-ead.innerHTML = `The color is ${color}`
+    ead.innerHTML = `The color is ${color}`
 
 }
